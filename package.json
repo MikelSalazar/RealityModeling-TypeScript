@@ -1,0 +1,33 @@
+{
+  "name": "reality-modeling",
+  "version": "0.1.0",
+  "description": "The TypeScript implementation of the Reality Modeling project.",
+  "author": "Mikel Salazar",
+  "license": "MIT",
+  "main": "builds/modules/index.js",
+  "scripts": {
+	"build": "tsc",
+	"build-watch": "tsc -w",
+	"test": "electron utilities/tester.mjs"
+},
+  "directories": {
+	"bin": "./builds/",
+	"doc": "./docs/",
+	"src": "./sources/",
+	"test": "./tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MikelSalazar/RealityModeling-TypeScript.git"
+  },
+  "keywords": [
+    "reality",
+    "modeling"
+  ],
+  "bugs": {
+    "url": "https://github.com/MikelSalazar/RealityModeling-TypeScript/issues"
+  },
+  "homepage": "https://github.com/MikelSalazar/RealityModeling-TypeScript#readme",
+  "devDependencies": {}
+  
+}

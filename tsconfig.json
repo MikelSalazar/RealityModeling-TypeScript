@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"module": "es2022",
+		"target": "es2024",
+		"lib": ["DOM", "es2024"],
+		"preserveWatchOutput": false,
+		"noImplicitAny": true,
+		"removeComments": false,
+		"preserveConstEnums": true,
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+		"rootDir": "sources/",
+		"outDir": "builds/modules/",
+		"sourceMap": true,
+		"skipLibCheck": true // Required to avoid errors with WebGPU types
+	},
+	"include": ["sources/**/*"],
+	"exclude": ["node_modules"]
+}

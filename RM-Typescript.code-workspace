@@ -1,0 +1,42 @@
+{
+	"title": "RML TypeScrip",
+	"folders": [{"path": "."}],
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "Build RM-TypeScript",
+				"type": "npm",
+				"icon": {"id": "run"},
+				"script": "build",
+				"group": "build",
+			},
+			{
+				"label": "Build-Watch RM-TypeScript",
+				"type": "npm",
+				"icon": {"id": "clock"},
+				"script": "build-watch",
+				"group": "build",
+			},
+			{
+				"label": "Clean RM-TypeScript",
+				"type": "npm",
+				"icon": {"id": "trashcan"},
+				"script": "clean",
+				"group": "build",
+				"problemMatcher": [],
+			},
+			{
+				"label": "Test RM-TypeScript",
+				"type": "npm",
+				"icon": {"id": "check-all"},
+				"script": "test",
+				"group": "test",
+				"problemMatcher": [],
+			}
+		]
+	},
+	"settings": {
+		"liveServer.settings.port": 5501,
+	}
+}
